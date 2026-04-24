@@ -1,0 +1,68 @@
+{
+  "status": "success",
+  "results": [
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzd2iaaflq/hero-cat-ink-portrait.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzd2iaaflq/hero-cat-ink-portrait.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzd2iaaflq/hero-cat-ink-portrait.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Artistic ink-sketch style portrait of a majestic cat with expressive eyes, drawn on aged parchment paper with quill ink lines, elegant calligraphic strokes, vintage manuscript aesthetic, warm sepia tones",
+      "style": "sketch",
+      "filename": "hero-cat-ink-portrait.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzy5ciaafnq/cat-ai-match.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzy5ciaafnq/cat-ai-match.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzy5ciaafnq/cat-ai-match.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "A cat silhouette overlaid with glowing circuit patterns and digital nodes, ink and parchment aesthetic, amber glowing lines on dark ink background, AI technology meets organic feline form",
+      "style": "minimalist",
+      "filename": "cat-ai-match.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzyx3aaafla/cat-adopt-gallery-1.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzyx3aaafla/cat-adopt-gallery-1.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzyx3aaafla/cat-adopt-gallery-1.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Orange tabby cat with warm golden lighting, sitting gracefully, soft parchment-toned background, ink sketch border elements, adoption portrait style",
+      "style": "photorealistic",
+      "filename": "cat-adopt-gallery-1.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzy3pyaafmq/cat-adopt-gallery-2.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzy3pyaafmq/cat-adopt-gallery-2.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzy3pyaafmq/cat-adopt-gallery-2.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Elegant black cat with piercing green eyes, mysterious and regal pose, dark ink background with subtle parchment texture, dramatic lighting",
+      "style": "photorealistic",
+      "filename": "cat-adopt-gallery-2.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzw4iaafla/cat-adopt-gallery-3.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzw4iaafla/cat-adopt-gallery-3.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzw4iaafla/cat-adopt-gallery-3.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Playful tuxedo cat mid-pounce, dynamic pose, parchment background with ink splatter accents, energetic and fun mood",
+      "style": "photorealistic",
+      "filename": "cat-adopt-gallery-3.jpg"
+    },
+    {
+      "status": "success",
+      "path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzvhaaafmq/cat-adopt-gallery-4.png",
+      "absolute_path": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzvhaaafmq/cat-adopt-gallery-4.png",
+      "url": "https://mgx-backend-cdn.metadl.com/generate/images/1150176/2026-04-24/nhzzvhaaafmq/cat-adopt-gallery-4.png",
+      "message": "Image generated successfully.\n\nNote: The image is on CDN and will be displayed automatically. Just describe what you created briefly, no need to mention filenames or URLs.",
+      "description": "Curious calico cat looking up with wide eyes, warm amber lighting, soft parchment background, ink illustration corner details",
+      "style": "photorealistic",
+      "filename": "cat-adopt-gallery-4.jpg"
+    }
+  ],
+  "success_count": 6,
+  "failed_count": 0,
+  "message": "Generated 6/6 images"
+}
